@@ -1,0 +1,4 @@
+# Réglages IntelliJ IDEA
+.idea/
+*.iml
+out/
